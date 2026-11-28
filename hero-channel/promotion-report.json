@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T08:00:59.501Z",
+  "generatedAt": "2026-11-28T20:17:14.369Z",
   "thresholds": {
     "minScore": 0.72,
     "minDetection": 0.55,
@@ -16,26 +16,14 @@
     "rotationMinAgeHours": 48,
     "rotationReuseCooldownHours": 48
   },
-  "promoted": [
-    "F1",
-    "INDYCAR"
-  ],
-  "promotionModes": {
-    "F1": "QUALITY_UPGRADE",
-    "INDYCAR": "INITIAL"
-  },
+  "promoted": [],
+  "promotionModes": {},
   "poolUpdated": [
-    "SUPERFORMULA",
-    "WEC",
-    "WRC"
+    "F1"
   ],
   "suppressed": [],
   "updatedCategories": [
-    "F1",
-    "INDYCAR",
-    "SUPERFORMULA",
-    "WEC",
-    "WRC"
+    "F1"
   ],
   "categories": {
     "WEC": {

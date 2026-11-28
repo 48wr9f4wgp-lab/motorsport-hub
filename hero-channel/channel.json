@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T08:00:59.501Z",
+  "generatedAt": "2026-11-28T20:17:14.369Z",
   "publicationPolicy": "CI_GATED_LIVE_HERO_CHANNEL",
   "categories": {
     "WEC": {
@@ -314,33 +314,6 @@
       "pool": [
         {
           "category": "F1",
-          "assetId": "auto-647721ad8a37-2026-08-21-Motorsport-Formel-1-Gro-er-Preis-der-Nied",
-          "version": "8f0b968b78891093",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:2026-08-21_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2241.jpg",
-          "sourceTitle": "File:2026-08-21 Motorsport, Formel 1, Großer Preis der Niederlande 2026 STP 2241.jpg",
-          "author": "Steffen Prößdorf",
-          "license": "CC BY-SA 4.0",
-          "sourceYear": 2026,
-          "sourceDate": "2026-08-21",
-          "role": "IDENTITY",
-          "qualityScore": 0.923,
-          "images": {
-            "small": {
-              "url": "https://raw.githubusercontent.com/48wr9f4wgp-lab/motorsport-hub/hero-live/hero-channel/assets/F1/auto-647721ad8a37-2026-08-21-Motorsport-Formel-1-Gro-er-Preis-der-Nied-small.jpg",
-              "width": 720,
-              "height": 720
-            },
-            "medium": {
-              "url": "https://raw.githubusercontent.com/48wr9f4wgp-lab/motorsport-hub/hero-live/hero-channel/assets/F1/auto-647721ad8a37-2026-08-21-Motorsport-Formel-1-Gro-er-Preis-der-Nied-medium.jpg",
-              "width": 1380,
-              "height": 640
-            }
-          },
-          "addedAt": "2026-10-23T11:49:02.281Z",
-          "lastShownAt": "2026-11-27T21:27:03.957Z"
-        },
-        {
-          "category": "F1",
           "assetId": "auto-1dc19f8ce1e3-UofC-Delta.png",
           "version": "9aa943aa80cf8e6b",
           "sourcePage": "https://commons.wikimedia.org/wiki/File:UofC_Delta.png",
@@ -371,6 +344,33 @@
           },
           "addedAt": "2026-11-25T08:48:53.803Z",
           "lastShownAt": "2026-11-28T08:00:59.501Z"
+        },
+        {
+          "category": "F1",
+          "assetId": "auto-647721ad8a37-2026-08-21-Motorsport-Formel-1-Gro-er-Preis-der-Nied",
+          "version": "8f0b968b78891093",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:2026-08-21_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2241.jpg",
+          "sourceTitle": "File:2026-08-21 Motorsport, Formel 1, Großer Preis der Niederlande 2026 STP 2241.jpg",
+          "author": "Steffen Prößdorf",
+          "license": "CC BY-SA 4.0",
+          "sourceYear": 2026,
+          "sourceDate": "2026-08-21",
+          "role": "IDENTITY",
+          "qualityScore": 0.923,
+          "images": {
+            "small": {
+              "url": "https://raw.githubusercontent.com/48wr9f4wgp-lab/motorsport-hub/hero-live/hero-channel/assets/F1/auto-647721ad8a37-2026-08-21-Motorsport-Formel-1-Gro-er-Preis-der-Nied-small.jpg",
+              "width": 720,
+              "height": 720
+            },
+            "medium": {
+              "url": "https://raw.githubusercontent.com/48wr9f4wgp-lab/motorsport-hub/hero-live/hero-channel/assets/F1/auto-647721ad8a37-2026-08-21-Motorsport-Formel-1-Gro-er-Preis-der-Nied-medium.jpg",
+              "width": 1380,
+              "height": 640
+            }
+          },
+          "addedAt": "2026-10-23T11:49:02.281Z",
+          "lastShownAt": "2026-11-27T21:27:03.957Z"
         }
       ],
       "recentAssetIds": [
@@ -587,8 +587,6 @@
           "sourceDate": "2026-11-20 14:22:36",
           "role": "IDENTITY",
           "qualityScore": 0.9175,
-          "addedAt": "2026-11-28T08:00:59.501Z",
-          "lastShownAt": "2026-11-28T08:00:59.501Z",
           "images": {
             "small": {
               "url": "https://raw.githubusercontent.com/48wr9f4wgp-lab/motorsport-hub/hero-live/hero-channel/assets/INDYCAR/auto-a1143e76a185-Rounds-Rocket-Indy-Car-1949-55672178955-.jpg-small.jpg",
@@ -600,7 +598,9 @@
               "width": 1380,
               "height": 640
             }
-          }
+          },
+          "addedAt": "2026-11-28T08:00:59.501Z",
+          "lastShownAt": "2026-11-28T08:00:59.501Z"
         }
       ],
       "recentAssetIds": [],

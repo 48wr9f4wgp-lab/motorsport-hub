@@ -1,6 +1,6 @@
 # Motorsport Hub — Live Hero Attribution
 
-Generated from `hero-live/hero-channel/channel.json` at 2026-11-28T08:00:59.501Z.
+Generated from `hero-live/hero-channel/channel.json` at 2026-11-28T20:17:14.369Z.
 
 This file is generated from the currently publishable Hero pool. It is the human-readable attribution surface for dynamic Hero imagery and should travel with public distribution links.
 
@@ -10,18 +10,18 @@ The software license for Motorsport Hub is separate from the image licenses list
 
 ## F1
 
-### Approved pool — File:2026-08-21 Motorsport, Formel 1, Großer Preis der Niederlande 2026 STP 2241.jpg
-
-- Author: Steffen Prößdorf
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-- Source: <https://commons.wikimedia.org/wiki/File:2026-08-21_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2241.jpg>
-- Modifications: crop/resize and presentation treatment as described above.
-
 ### Current live — File:UofC Delta.png
 
 - Author: NyarOmninode
 - License: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - Source: <https://commons.wikimedia.org/wiki/File:UofC_Delta.png>
+- Modifications: crop/resize and presentation treatment as described above.
+
+### Approved pool — File:2026-08-21 Motorsport, Formel 1, Großer Preis der Niederlande 2026 STP 2241.jpg
+
+- Author: Steffen Prößdorf
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Source: <https://commons.wikimedia.org/wiki/File:2026-08-21_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2241.jpg>
 - Modifications: crop/resize and presentation treatment as described above.
 
 ## INDYCAR
