@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:40:41.095Z",
+  "generatedAt": "2026-12-01T02:31:49.995Z",
   "thresholds": {
     "minScore": 0.72,
     "minDetection": 0.55,
@@ -16,19 +16,14 @@
     "rotationMinAgeHours": 48,
     "rotationReuseCooldownHours": 48
   },
-  "promoted": [
+  "promoted": [],
+  "promotionModes": {},
+  "poolUpdated": [
     "F1",
     "SUPERFORMULA",
     "WEC",
     "WRC"
   ],
-  "promotionModes": {
-    "F1": "POOL_ROTATION",
-    "SUPERFORMULA": "POOL_ROTATION",
-    "WEC": "POOL_ROTATION",
-    "WRC": "POOL_ROTATION"
-  },
-  "poolUpdated": [],
   "suppressed": [],
   "updatedCategories": [
     "F1",
@@ -54,7 +49,7 @@
     "F1": {
       "assetId": "auto-3365de27bff0-Lotus-79-Cosworth-Ford-1978-55674860187-.jpg",
       "qualityScore": 0.9535,
-      "poolSize": 3,
+      "poolSize": 2,
       "sourceTitle": "File:Lotus 79 Cosworth-Ford (1978) (55674860187).jpg",
       "rotationMode": "POOL_ROTATION"
     },
